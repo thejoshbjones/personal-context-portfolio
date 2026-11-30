@@ -345,3 +345,6 @@ These pages show a system diagram for “Nova Wafers.” The clearer inked versi
 	- $900,000 -> $300,000
 ![[Pasted image 20260630081812.png]]
 ![[Pasted image 20260630163149.png]]
+## F.T Challenge Statement (p.185)
+![[Pasted image 20261119183059.png]]
+![[Pasted image 20261119183541.png]]![[Pasted image 20261119184021.png]]![[Pasted image 20261119185653.png]]![[Pasted image 20261119185801.png]]![[Pasted image 20261119185919.png]]

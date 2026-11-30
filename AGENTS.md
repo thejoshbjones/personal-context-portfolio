@@ -91,6 +91,7 @@ Previous year indexes:
 [[2024-Index]]
 [[2025-Index]]
 
+
 ### Operational Knowledge Layer
 - [[ITVoice]] — operational context, planning notes, vendor/partner 
   notes. These are reference notes, not action items.
