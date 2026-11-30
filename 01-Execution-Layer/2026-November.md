@@ -132,4 +132,4 @@ November
 - [ ] Send emails to Brian Clause <--pg67-11-19
 	- [ ] AI Stuff - JJC <--pg67-11-19
 	- [ ] AI Hackathon with Jesse - FT <--pg67-11-19
-- [ ] Test
+- [ ] This is a fresh Test for iPhone sync back
