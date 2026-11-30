@@ -4666,6 +4666,49 @@ var init_desktopSync = __esm({
         }
         this.showSyncSuccessNotice();
       }
+      async pushNotes() {
+        const settings = this.getSettings();
+        const remote = settings.remoteURL.trim();
+        const git = this.createGit();
+        const os = require("os");
+        const hostname = os.hostname();
+        const statusResult = await git.status().catch(() => {
+          this.showNotice("Vault is not a Git repo or git binary cannot be found.", "ERROR", 1e4);
+          return void 0;
+        });
+        if (!statusResult) {
+          return;
+        }
+        const clean = statusResult.isClean();
+        if (clean) {
+          this.showNotice("GitHub Sync: nothing to push (up to date).", "INFO");
+          return;
+        }
+        const date = new Date();
+        const msg = `${hostname} ${date.getFullYear()}-${date.getMonth() + 1}-${date.getDate()}:${date.getHours()}:${date.getMinutes()}:${date.getSeconds()}`;
+        try {
+          await git.add("./*").commit(msg);
+        } catch (e) {
+          this.showNotice(e, "ERROR", 1e4);
+          return;
+        }
+        try {
+          await git.removeRemote("origin").catch(() => {
+          });
+          await git.addRemote("origin", remote).catch(() => {
+          });
+        } catch (e) {
+          this.showNotice(e, "ERROR", 1e4);
+          return;
+        }
+        try {
+          await git.push("origin", "main", ["-u"]);
+        } catch (e) {
+          this.showNotice(e, "ERROR", 1e4);
+          return;
+        }
+        this.showSyncSuccessNotice();
+      }
       async checkStatusOnStart() {
         try {
           const git = this.createGit();
@@ -5606,6 +5649,14 @@ var GHSyncPlugin = class extends import_obsidian2.Plugin {
       await this.getMobileEngine().syncNotes();
     }
   }
+  async PushNotes() {
+    var _a2;
+    if (import_obsidian2.Platform.isDesktopApp) {
+      await ((_a2 = this.getDesktopEngine()) == null ? void 0 : _a2.pushNotes());
+    } else {
+      await this.getMobileEngine().push(false);
+    }
+  }
   async CheckStatusOnStart() {
     var _a2;
     if (import_obsidian2.Platform.isDesktopApp) {
@@ -5627,23 +5678,23 @@ var GHSyncPlugin = class extends import_obsidian2.Plugin {
         this.SyncNotes();
       }
     });
+    const pushRibbonEl = this.addRibbonIcon("upload", "Push to Remote", () => {
+      this.PushNotes();
+    });
+    pushRibbonEl.addClass("gh-sync-push-ribbon");
+    this.addCommand({
+      id: "github-sync-push",
+      name: "Push to Remote",
+      callback: () => {
+        this.PushNotes();
+      }
+    });
     if (import_obsidian2.Platform.isMobile) {
-      const pushRibbonEl = this.addRibbonIcon("upload", "Push to Remote", () => {
-        this.getMobileEngine().push(false);
-      });
-      pushRibbonEl.addClass("gh-sync-push-ribbon");
       this.addCommand({
         id: "github-sync-pull",
         name: "Pull from Remote (Mobile)",
         callback: () => {
           this.getMobileEngine().pull(false);
-        }
-      });
-      this.addCommand({
-        id: "github-sync-push",
-        name: "Push to Remote (Mobile)",
-        callback: () => {
-          this.getMobileEngine().push(false);
         }
       });
     }

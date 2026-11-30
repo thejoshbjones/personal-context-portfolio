@@ -29,6 +29,10 @@
 		- Board Stuff
 			- MIT Ticket Board
 			- Alert Board Flow
+- 11/30/2026
+	- Will
+		- 
+	- Todd
 
 ## 1:1 Down
 - 11/12/2026
@@ -42,7 +46,11 @@
 				- Repurposed ports to serve as access layer for new hyper-v cluster
 				- 10 year old switches
 				- Ask Mike
-		- 
+- 11/30/2026
+	- Dub
+		- [ ] TBR Schedules
+		- Switch
+			- [ ] Follow Up with Frank on RMA sending to Douglas Abbott at Cisco
 
 ## Integrations
 
