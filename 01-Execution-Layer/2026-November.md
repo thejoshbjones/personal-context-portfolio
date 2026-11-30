@@ -134,3 +134,4 @@ November
 	- [ ] AI Hackathon with Jesse - FT <--pg67-11-19
 - [ ] Desktop Test
 - [ ] iPhone test 
+- [ ] Desktop Test 2
