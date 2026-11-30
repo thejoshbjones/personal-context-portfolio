@@ -132,5 +132,4 @@ November
 - [ ] Send emails to Brian Clause <--pg67-11-19
 	- [ ] AI Stuff - JJC <--pg67-11-19
 	- [ ] AI Hackathon with Jesse - FT <--pg67-11-19
-	- [ ] 
-- [ ] This is a test
+- [ ] This is from the desktop
