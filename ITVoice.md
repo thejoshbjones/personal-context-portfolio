@@ -1,3 +1,16 @@
+<<<<<<< LOCAL (iPhone)
+[[Platformation]]
+[[Digital Transformation]]
+[[Managed IT]]
+[[Cyber Security]]
+[[Cloud]]
+[[VoiceCarrier]]
+[[Legal]]
+[[Customers]]
+[[Management Tasks]]
+[[Integrations]]
+
+=======
 [[Platformation]]
 [[Digital Transformation]]
 [[Managed IT]]
@@ -9,3 +22,4 @@
 [[Management Tasks]]
 [[Integrations]]
 [[1-1 Tasks]]
+>>>>>>> REMOTE (main)
