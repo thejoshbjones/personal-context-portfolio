@@ -40,9 +40,9 @@
 ---
 ## Monthly Tasks (October 26 OverView) (p.62) 
 
-- Setup Connection w/Woz <-- [[2026-September]]
-- Tech, Spirit, Cultuer <-- [[2026-September]]
-- Finance Audit Agent <-- [[2026-September]]
+- Setup Connection w/Woz <-- [[2026-September]] 
+- Tech, Spirit, Cultuer <-- [[2026-September]] --> [[2026-November]]
+- Finance Audit Agent <-- [[2026-September]] --> [[2026-November]]
 
 ---
 ## 2026-10-05 (p.63)
