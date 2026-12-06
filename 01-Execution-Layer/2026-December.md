@@ -48,23 +48,30 @@
 ## 2026-12-01 (p.71)
 
 - [ ] Review & Initial outreach to Galactic Advisors Customers <--pg68-11-30  -->pg71-12-2
-- [ ] Find Scheduling Guides used by dispatch   -->pg71-12-1
+- [x] Find Scheduling Guides used by dispatch <--pg68-11-30  -->pg71-12-2
+- [x] 1:1 calls w/team
 
 ---
 
 ## 2026-12-02 (p.71)
 
 - [ ] Review & Initial outreach to Galactic Advisors Customers <--pg71-12-1  -->pg71-12-3
-- [ ] Find Scheduling Guides used by dispatch <--pg71-12-1
-- [ ] AI Strategic Planning
+- [x] Find Scheduling Guides used by dispatch <--pg71-12-1
+- [x] AI Strategic Planning
 
 ---
 
 ## 2026-12-03 (p.71)
 
 - [ ] Review & Initial outreach to Galactic Advisors Customers <--pg71-12-2
-- [ ] Into Jake Fowler & Kelli Sarran re: configuration import project
-- [ ] MIT Escalation Team Weekly Call
-- [ ] Alert Board Flow 
+- [x] Into Jake Fowler & Kelli Sarran re: configuration import project
+- [x] MIT Escalation Team Weekly Call
+- [x] Alert Board Flow <--pg67-11-19
+- [x] Connect w/Bob  <--pg67-11-19
 
 ---
+
+## 2026-12-06 (p.71)
+
+O Canes Tryouts
+- [ ] Send connection from F.T. Events  <--pg67-11-19
