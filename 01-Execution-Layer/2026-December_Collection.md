@@ -8,9 +8,13 @@
 ## 1:1 Up
 - 12/7/2026
 	- Will
-		- Ticket Count Report and Metrics
-		- OCP Update
 		- Jake's lack of response
+		- Ticket Count Report and Metrics
+		- Galactic Scan Update
+		- RocketCyber  Eval
+		- OCP Update
+		- Tina Job Description
+		- Mauser and Questar...brutal
 	- Todd
 
 ## 1:1 Down
