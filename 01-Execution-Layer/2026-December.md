@@ -89,7 +89,7 @@ O Canes Tryouts
 	- [ ] AI Hackathon with Jesse - FT
 - [x] Connect Scott and Zachary
 - [x] Clear Barracuda
-- [ ] Finish Tiers Doc
+- [ ] Finish Tiers Doc -->pg72-12-7
 - [x] Verify and Send Phil Email
 - [x] Finish Time for Questar
 
@@ -109,3 +109,4 @@ O Canes Tryouts
 - [ ] Validate Chris's Guardian deployment standard and make it available outside projects (KRISP: ITV - Adding/Removing Users 11-13, due 11-25)
 - [ ] Figure out Kaseya costs (from 1:1 w/Will on 11/16)
 - [x] Send LOB Standards Email
+- [ ] Finish Tiers Doc <--pg71-12-6
