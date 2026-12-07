@@ -15,6 +15,7 @@
 		- OCP Update
 		- Tina Job Description
 		- Mauser and Questar...brutal
+		- [ ] Send Vigilant Non-Renewal
 	- Todd
 
 ## 1:1 Down
