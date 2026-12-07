@@ -97,14 +97,14 @@ O Canes Tryouts
 ## 2026-12-07 (p.72)
 
 - [ ] Schedule the Brazos audit closing meeting (KRISP: ITV - Brazos ITSC 11-18, due 11-25)
-- [ ] Send Dan Confirmation on Plains
-- [ ] Call Crockett
-- [ ] Call Plains
+- [x] Send Dan Confirmation on Plains
+- [x] Call Crockett
+- [x] Call Plains
 - [x] Follow up with ScalePad and decide whether to remove the payment method (KRISP: ITV - MIT, Cloud & Cyber LOB 11-18, due 11-20)
 - [ ] Get the audit reports from the team and send them to Todd (KRISP: ITV - Brazos ITSC 11-18, due 11-24)
 - [ ] Send the tabletop test report to the team (KRISP: ITV - Brazos ITSC 11-18, due 11-25)
-- [ ] Ask Tina about CyberFox customers being introduced to overages (KRISP: ITV - MIT, Cloud & Cyber LOB 11-18, due 12-3)
-- [ ] Rework how team reports are presented with Jordan, Tina and Dub (KRISP: ITV - MIT, Cloud & Cyber LOB 11-18, due 12-9)
+- [x] Ask Tina about CyberFox customers being introduced to overages (KRISP: ITV - MIT, Cloud & Cyber LOB 11-18, due 12-3)
+- [x] Rework how team reports are presented with Jordan, Tina and Dub (KRISP: ITV - MIT, Cloud & Cyber LOB 11-18, due 12-9)
 - [ ] Split project COGS from MRR COGS and separate MRR vs project profitability on the slides (KRISP: ITV - MIT, Cloud & Cyber LOB 11-18, due 12-9)
 - [ ] Validate Chris's Guardian deployment standard and make it available outside projects (KRISP: ITV - Adding/Removing Users 11-13, due 11-25)
 - [ ] Figure out Kaseya costs (from 1:1 w/Will on 11/16)
