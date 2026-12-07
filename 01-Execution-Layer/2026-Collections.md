@@ -348,3 +348,15 @@ These pages show a system diagram for “Nova Wafers.” The clearer inked versi
 ## F.T Challenge Statement (p.185)
 ![[Pasted image 20261119183059.png]]
 ![[Pasted image 20261119183541.png]]![[Pasted image 20261119184021.png]]![[Pasted image 20261119185653.png]]![[Pasted image 20261119185801.png]]![[Pasted image 20261119185919.png]]
+
+## Call w/Shane Sokoll  (p.183)
+- pray for next role
+## Call w/Damien Stevens  (p.183)
+- prayer
+	- 8yo daughter
+	- toxic mold healing
+- Family
+	- Wife -> Evelyn
+	- Boy -> 16yo -> 
+	- Boy -> 14yo ->
+	- Girl -> 8yo -> Charlotte

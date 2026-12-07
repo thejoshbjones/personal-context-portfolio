@@ -44,7 +44,6 @@
 - Finance Audit Agent <--[[2026-November]]
 
 ---
-
 ## 2026-12-01 (p.71)
 
 - [ ] Review & Initial outreach to Galactic Advisors Customers <--pg68-11-30  -->pg71-12-2
@@ -52,7 +51,6 @@
 - [x] 1:1 calls w/team
 
 ---
-
 ## 2026-12-02 (p.71)
 
 - [ ] Review & Initial outreach to Galactic Advisors Customers <--pg71-12-1  -->pg71-12-3
@@ -60,7 +58,6 @@
 - [x] AI Strategic Planning
 
 ---
-
 ## 2026-12-03 (p.71)
 
 - [ ] Review & Initial outreach to Galactic Advisors Customers <--pg71-12-2
@@ -70,8 +67,37 @@
 - [x] Connect w/Bob  <--pg67-11-19
 
 ---
-
 ## 2026-12-06 (p.71)
 
 O Canes Tryouts
 - [ ] Send connection from F.T. Events  <--pg67-11-19
+- [x] Ask Mike to verify the Nashville Hyper-V network write-up (KRISP: ITV - Will and Dub 11-16, due 11-23)
+- [x] Follow up with Melody on the divergence between cloud resale revenue and COGS (KRISP: ITV - MIT, Cloud & Cyber LOB 11-18, due 11-19)
+- [ ] Connect Scott and Zachary
+- [ ] Send emails to Brian Clause
+	- [ ] AI Stuff - JJC
+	- [ ] AI Hackathon with Jesse - FT
+- [x] Dan
+	- [x] Send Letterhead
+	- [x] Check on Lending Compliance for Plains
+- [x] Follow up with Peter and Jordan on turning off the Kaseya auto-renewal (KRISP: ITV - MIT, Cloud & Cyber LOB 11-18, due 11-19)
+- [x] Call John (InBank) after Thanksgiving about the V-PenTest commitment (KRISP: ITV - MIT, Cloud & Cyber LOB 11-18, due 11-30)
+- [x] Set up a meeting with Tina, Kelly and James to rethink the cyber tool stack and strategy (KRISP: ITV - Cyber LOB Preso (For Wed) 11-18, due 11-20)
+- [x] Meet with Dub and write up the Nashville Hyper-V migration for Will and others (KRISP: ITV - Will 11-16, due 11-23)
+- [x] Confirm with Adam and Dub whether the additional Nashville switches are still needed (KRISP: ITV - Will 11-16, due 11-23)
+- [x] Confirm Brazos audit is closed and tell Kris the scanning software can be removed (KRISP: ITV - Brazos ITSC 11-18, due 11-24)
+- [x] Go through Domotz, Auvik and PRTG with Adam for price normalization (KRISP: ITV - Will 11-16, due 11-23)
+- [x] Look into Todyl (from 1:1 w/Will on 11/16)
+
+---
+## 2026-12-07 (p.72)
+
+- [ ] Schedule the Brazos audit closing meeting (KRISP: ITV - Brazos ITSC 11-18, due 11-25)
+- [ ] Follow up with ScalePad and decide whether to remove the payment method (KRISP: ITV - MIT, Cloud & Cyber LOB 11-18, due 11-20)
+- [ ] Get the audit reports from the team and send them to Todd (KRISP: ITV - Brazos ITSC 11-18, due 11-24)
+- [ ] Send the tabletop test report to the team (KRISP: ITV - Brazos ITSC 11-18, due 11-25)
+- [ ] Ask Tina about CyberFox customers being introduced to overages (KRISP: ITV - MIT, Cloud & Cyber LOB 11-18, due 12-3)
+- [ ] Rework how team reports are presented with Jordan, Tina and Dub (KRISP: ITV - MIT, Cloud & Cyber LOB 11-18, due 12-9)
+- [ ] Split project COGS from MRR COGS and separate MRR vs project profitability on the slides (KRISP: ITV - MIT, Cloud & Cyber LOB 11-18, due 12-9)
+- [ ] Validate Chris's Guardian deployment standard and make it available outside projects (KRISP: ITV - Adding/Removing Users 11-13, due 11-25)
+- [ ] Figure out Kaseya costs (from 1:1 w/Will on 11/16)
