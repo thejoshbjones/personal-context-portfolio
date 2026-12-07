@@ -87,8 +87,8 @@ O Canes Tryouts
 - [ ] Send emails to Brian Clause
 	- [ ] AI Stuff - JJC
 	- [ ] AI Hackathon with Jesse - FT
-- [ ] Connect Scott and Zachary
-- [ ] Clear Barracuda
+- [x] Connect Scott and Zachary
+- [x] Clear Barracuda
 - [ ] Finish Tiers Doc
 - [ ] Verify and Send Phil Email
 - [ ] Finish Time for Questar
