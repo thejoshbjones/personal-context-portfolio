@@ -41,8 +41,8 @@ November
 ---
 ## Monthly Tasks (November 26 OverView) (p.66) 
 
-- Tech, Spirit, Culture <--pg62-October
-- Finance Audit Agent <--pg62-October
+- Tech, Spirit, Culture <--[[2026-October]] --> [[2026-December]]
+- Finance Audit Agent <--[[2026-October]] --> [[2026-December]]
 
 ---
 
@@ -87,23 +87,51 @@ November
 - [x] Call w/Jake re:configuration expiration import
 - [x] Create loop for ghost board triage skill
 - [x] Prep schedule for next week
-- [ ] Alert Board Flow (from 1:1 w/Todd on 11/16) -->pg67-11-20
+- [x] Alert Board Flow (from 1:1 w/Todd on 11/16) -->pg71-12-3
 - [x] Leadership Capacity Form - 20th (from 1:1 w/Todd on 11/16)
-- [x] Connect with Bob (from 1:1 w/Todd on 11/16)
+- [x] Connect with Bob (from 1:1 w/Todd on 11/16)-->pg71-12-3
 - [x] Remove Tom from Tina's Plate (from 1:1 w/Tina on 11/12)
-- [ ] Send Connections from F.T. Events -->pg67-11-20
+- [ ] Send Connections from F.T. Events -->pg71-12-6
 - [x] AI Policy
 	- [x] Concordia
 	- [x] Antioch
 - [x] Minute Game Beta's
-- [ ] Connect Scott and Zachary -->pg67-11-20
-- [ ] Send emails to Brian Clause -->pg67-11-20
-	- [ ] AI Stuff - JJC -->pg67-11-20
-	- [ ] AI Hackathon with Jesse - FT -->pg67-11-20
 
 ---
 ## 2026-11-20 (p.67)
 
+- [x] Follow Up w/John from InBank
+- [x] Schedule recurring calls w/Jonathan -->pg68-11-23
+- [x] Network Monitoring Solution Call
+
+
+---
+## 2026-11-23 (p.68)
+
+- [x] Schedule recurring calls w/Jonathan <--pg67-11-20
+- [x] Capacity Feedback Form Review
+- [x] Response for Tom @ Bauman 
+
+
+---
+## 2026-11-24 (p.68)
+
+- [x] Understand SPLA Cost Changes
+- [x] MIT Operations Management Calls
+- [x] Email Dan from PBH
+
+---
+## 2026-11-30 (p.68)
+
+ - [ ] Review & Initial outreach to Galactic Advisors Customers  -->pg71-12-1
+ - [x] Sales Engineering Triage Call  -->pg71-12-1
+ - [x] Find Scheduling Guides used by dispatch   -->pg71-12-1
+
+---
+- [ ] Connect Scott and Zachary -->pg67-11-20
+- [ ] Send emails to Brian Clause -->pg67-11-20
+	- [ ] AI Stuff - JJC -->pg67-11-20
+	- [ ] AI Hackathon with Jesse - FT -->pg67-11-20
 - [ ] Ask Mike to verify the Nashville Hyper-V network write-up (KRISP: ITV - Will and Dub 11-16, due 11-23)
 - [ ] Follow up with Melody on the divergence between cloud resale revenue and COGS (KRISP: ITV - MIT, Cloud & Cyber LOB 11-18, due 11-19)
 - [ ] Follow up with Peter and Jordan on turning off the Kaseya auto-renewal (KRISP: ITV - MIT, Cloud & Cyber LOB 11-18, due 11-19)
@@ -125,7 +153,6 @@ November
 - [ ] Validate Chris's Guardian deployment standard and make it available outside projects (KRISP: ITV - Adding/Removing Users 11-13, due 11-25)
 - [ ] Look into Todyl (from 1:1 w/Will on 11/16)
 - [ ] Figure out Kaseya costs (from 1:1 w/Will on 11/16)
-
 - [ ] Alert Board Flow (from 1:1 w/Todd on 11/16) <--pg67-11-19
 - [ ] Send Connections from F.T. Events <--pg67-11-19
 - [ ] Connect Scott and Zachary <--pg67-11-19
