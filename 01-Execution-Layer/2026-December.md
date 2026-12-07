@@ -73,10 +73,6 @@ O Canes Tryouts
 - [ ] Send connection from F.T. Events  <--pg67-11-19
 - [x] Ask Mike to verify the Nashville Hyper-V network write-up (KRISP: ITV - Will and Dub 11-16, due 11-23)
 - [x] Follow up with Melody on the divergence between cloud resale revenue and COGS (KRISP: ITV - MIT, Cloud & Cyber LOB 11-18, due 11-19)
-- [ ] Connect Scott and Zachary
-- [ ] Send emails to Brian Clause
-	- [ ] AI Stuff - JJC
-	- [ ] AI Hackathon with Jesse - FT
 - [x] Dan
 	- [x] Send Letterhead
 	- [x] Check on Lending Compliance for Plains
@@ -88,11 +84,22 @@ O Canes Tryouts
 - [x] Confirm Brazos audit is closed and tell Kris the scanning software can be removed (KRISP: ITV - Brazos ITSC 11-18, due 11-24)
 - [x] Go through Domotz, Auvik and PRTG with Adam for price normalization (KRISP: ITV - Will 11-16, due 11-23)
 - [x] Look into Todyl (from 1:1 w/Will on 11/16)
+- [ ] Send emails to Brian Clause
+	- [ ] AI Stuff - JJC
+	- [ ] AI Hackathon with Jesse - FT
+- [ ] Connect Scott and Zachary
+- [ ] Clear Barracuda
+- [ ] Finish Tiers Doc
+- [ ] Verify and Send Phil Email
+- [ ] Finish Time for Questar
 
 ---
 ## 2026-12-07 (p.72)
 
 - [ ] Schedule the Brazos audit closing meeting (KRISP: ITV - Brazos ITSC 11-18, due 11-25)
+- [ ] Send Dan Confirmation on Plains
+- [ ] Call Crockett
+- [ ] Call Plains
 - [ ] Follow up with ScalePad and decide whether to remove the payment method (KRISP: ITV - MIT, Cloud & Cyber LOB 11-18, due 11-20)
 - [ ] Get the audit reports from the team and send them to Todd (KRISP: ITV - Brazos ITSC 11-18, due 11-24)
 - [ ] Send the tabletop test report to the team (KRISP: ITV - Brazos ITSC 11-18, due 11-25)
