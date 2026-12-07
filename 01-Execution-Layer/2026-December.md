@@ -90,8 +90,8 @@ O Canes Tryouts
 - [x] Connect Scott and Zachary
 - [x] Clear Barracuda
 - [ ] Finish Tiers Doc
-- [ ] Verify and Send Phil Email
-- [ ] Finish Time for Questar
+- [x] Verify and Send Phil Email
+- [x] Finish Time for Questar
 
 ---
 ## 2026-12-07 (p.72)
