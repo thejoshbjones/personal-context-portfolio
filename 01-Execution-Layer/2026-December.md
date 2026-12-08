@@ -60,7 +60,7 @@
 ---
 ## 2026-12-03 (p.71)
 
-- [ ] Review & Initial outreach to Galactic Advisors Customers <--pg71-12-2
+- [ ] Review & Initial outreach to Galactic Advisors Customers <--pg71-12-2 -->pg72-12-8
 - [x] Into Jake Fowler & Kelli Sarran re: configuration import project
 - [x] MIT Escalation Team Weekly Call
 - [x] Alert Board Flow <--pg67-11-19
@@ -109,4 +109,10 @@ O Canes Tryouts
 - [ ] Validate Chris's Guardian deployment standard and make it available outside projects (KRISP: ITV - Adding/Removing Users 11-13, due 11-25)
 - [ ] Figure out Kaseya costs (from 1:1 w/Will on 11/16)
 - [x] Send LOB Standards Email
-- [ ] Finish Tiers Doc <--pg71-12-6
+- [x] Finish Tiers Doc <--pg71-12-6
+
+
+---
+## 2026-12-08 (p.72)
+
+- [ ] Review & Initial outreach to Galactic Advisors Customers <--pg71-12-3
