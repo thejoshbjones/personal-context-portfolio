@@ -25,3 +25,7 @@
 ## Integrations
 
 ## EOS & Configs
+
+- TDB January 11th
+- Morley -> out last two weeks
+- Kevin
