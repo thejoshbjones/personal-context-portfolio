@@ -30,7 +30,10 @@
 - Morley -> out last two weeks
 - Kevin
 
-Life Button AI
-GoHighLevel
-Discord for 1099's
-West Demoines
+- approved list
+	- Life Button AI
+	- GoHighLevel
+- Firewall Issue
+	- Discord video
+	- Assurity's website assurelink.assurity.com
+- Send Policies
