@@ -29,3 +29,8 @@
 - TDB January 11th
 - Morley -> out last two weeks
 - Kevin
+
+Life Button AI
+GoHighLevel
+Discord for 1099's
+West Demoines
