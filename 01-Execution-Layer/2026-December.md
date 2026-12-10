@@ -150,3 +150,4 @@ O Canes Tryouts
 - [ ] Send the tabletop test report to the team (KRISP: ITV - Brazos ITSC 11-18, due 11-25) <--pg72-12-8
 - [ ] Figure out Kaseya costs (from 1:1 w/Will on 11/16)
 - [ ] Update Certification List and Layer with Tiers Doc
+- [x] Send Vigilant Non-Renewal
