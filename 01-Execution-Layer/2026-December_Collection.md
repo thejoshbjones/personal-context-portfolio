@@ -21,6 +21,17 @@
 ## 1:1 Down
 - 12/6/2026
 	- Dub
+		- Slow Down
+- 12/10/2026
+	- Kellie
+		- Bank Emails
+		- Configs Project
+		- Tool Config
+	- Tina
+		- Laptop Situation
+		- Audit Situation
+		- Job Description
+		- Sophos
 
 ## Integrations
 

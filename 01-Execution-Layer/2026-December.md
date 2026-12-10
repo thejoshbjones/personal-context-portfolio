@@ -148,6 +148,5 @@ O Canes Tryouts
 - [ ] Get the audit reports from the team and send them to Todd (KRISP: ITV - Brazos ITSC 11-18, due 11-24) <--pg72-12-8
 - [ ] Finalize tabletop <--pg72-12-8
 - [ ] Send the tabletop test report to the team (KRISP: ITV - Brazos ITSC 11-18, due 11-25) <--pg72-12-8
-
-
 - [ ] Figure out Kaseya costs (from 1:1 w/Will on 11/16)
+- [ ] Update Certification List and Layer with Tiers Doc
