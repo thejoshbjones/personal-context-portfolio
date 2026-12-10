@@ -96,18 +96,18 @@ O Canes Tryouts
 ---
 ## 2026-12-07 (p.72)
 
-- [ ] Schedule the Brazos audit closing meeting (KRISP: ITV - Brazos ITSC 11-18, due 11-25)
+- [ ] Schedule the Brazos audit closing meeting (KRISP: ITV - Brazos ITSC 11-18, due 11-25) -->pg72-12-8
 - [x] Send Dan Confirmation on Plains
 - [x] Call Crockett
 - [x] Call Plains
 - [x] Follow up with ScalePad and decide whether to remove the payment method (KRISP: ITV - MIT, Cloud & Cyber LOB 11-18, due 11-20)
-- [ ] Get the audit reports from the team and send them to Todd (KRISP: ITV - Brazos ITSC 11-18, due 11-24)
-- [ ] Send the tabletop test report to the team (KRISP: ITV - Brazos ITSC 11-18, due 11-25)
+- [ ] Get the audit reports from the team and send them to Todd (KRISP: ITV - Brazos ITSC 11-18, due 11-24) -->pg72-12-8
+- [ ] Finalize tabletop --> pg72-12-8
+- [ ] Send the tabletop test report to the team (KRISP: ITV - Brazos ITSC 11-18, due 11-25) -->pg72-12-8
 - [x] Ask Tina about CyberFox customers being introduced to overages (KRISP: ITV - MIT, Cloud & Cyber LOB 11-18, due 12-3)
 - [x] Rework how team reports are presented with Jordan, Tina and Dub (KRISP: ITV - MIT, Cloud & Cyber LOB 11-18, due 12-9)
 - [ ] Split project COGS from MRR COGS and separate MRR vs project profitability on the slides (KRISP: ITV - MIT, Cloud & Cyber LOB 11-18, due 12-9)
-- [ ] Validate Chris's Guardian deployment standard and make it available outside projects (KRISP: ITV - Adding/Removing Users 11-13, due 11-25)
-- [ ] Figure out Kaseya costs (from 1:1 w/Will on 11/16)
+- [ ] Validate Chris's Guardian deployment standard and make it available outside projects (KRISP: ITV - Adding/Removing Users 11-13, due 11-25) -->pg72-12-8
 - [x] Send LOB Standards Email
 - [x] Finish Tiers Doc <--pg71-12-6
 
@@ -115,4 +115,39 @@ O Canes Tryouts
 ---
 ## 2026-12-08 (p.72)
 
-- [ ] Review & Initial outreach to Galactic Advisors Customers <--pg71-12-3
+- [x] Review & Initial outreach to Galactic Advisors Customers <--pg71-12-3
+- [x] Update Tiers doc for current state
+- [ ] Schedule the Brazos audit closing meeting (KRISP: ITV - Brazos ITSC 11-18, due 11-25) <--pg72-12-7 -->pg73-12-10
+- [ ] Validate Chris's Guardian deployment standard and make it available outside projects (KRISP: ITV - Adding/Removing Users 11-13, due 11-25) <--pg72-12-7 -->pg73-12-10
+- [ ] Get the audit reports from the team and send them to Todd (KRISP: ITV - Brazos ITSC 11-18, due 11-24) <--pg72-12-7 -->pg73-12-10
+- [ ] Finalize tabletop <--pg72-12-7 -->pg73-12-10
+- [ ] Send the tabletop test report to the team (KRISP: ITV - Brazos ITSC 11-18, due 11-25) <--pg72-12-7 -->pg73-12-10
+- [x] Sales Engineer Board Triage Call
+- [x] Ask Dub for Documentation Files -->pg72-12-9
+- [x] Review Cloud Escalation Process w/LOB Leaders -->pg72-12-9
+
+---
+## 2026-12-09 (p.72)
+
+- [x] Ask Dub for Documentation Files <--pg72-12-8
+- [x] Review Cloud Escalation Process w/LOB Leaders <--pg72-12-8
+- [x] Schedule call to test OCP Interview Experience
+
+---
+## 2026-12-10 (p.72)
+
+- [ ] Board Change Review Meeting
+- [ ] Follow Up Actions from Advantage Group Call
+- [ ] Finalize Cyber Billing Answers
+- [ ] Switch Emails
+	- [ ] Lindsey
+	- [ ] Vivian
+	- [ ] Tim
+- [ ] Schedule the Brazos audit closing meeting (KRISP: ITV - Brazos ITSC 11-18, due 11-25) <--pg72-12-8
+- [ ] Validate Chris's Guardian deployment standard and make it available outside projects (KRISP: ITV - Adding/Removing Users 11-13, due 11-25) <--pg72-12-8
+- [ ] Get the audit reports from the team and send them to Todd (KRISP: ITV - Brazos ITSC 11-18, due 11-24) <--pg72-12-8
+- [ ] Finalize tabletop <--pg72-12-8
+- [ ] Send the tabletop test report to the team (KRISP: ITV - Brazos ITSC 11-18, due 11-25) <--pg72-12-8
+
+
+- [ ] Figure out Kaseya costs (from 1:1 w/Will on 11/16)
