@@ -160,4 +160,4 @@ O Canes Tryouts
 	- Discord video
 	- Assurity's website assurelink.assurity.com
 - [x] Send AI Policy Templates
-- [ ] Sign Up For Select Tryouts
+- [x] Sign Up For Select Tryouts
