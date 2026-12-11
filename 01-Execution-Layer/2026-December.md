@@ -151,3 +151,13 @@ O Canes Tryouts
 - [ ] Figure out Kaseya costs (from 1:1 w/Will on 11/16)
 - [ ] Update Certification List and Layer with Tiers Doc
 - [x] Send Vigilant Non-Renewal
+- [ ] Trinity Audit Review
+- [x] Setup approved list Process
+	- For Advantage Group
+		- Life Button AI
+		- GoHighLevel
+- [x] Review Firewall Issue?
+	- Discord video
+	- Assurity's website assurelink.assurity.com
+- [x] Send AI Policy Templates
+- [ ] Sign Up For Select Tryouts

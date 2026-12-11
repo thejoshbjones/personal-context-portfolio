@@ -35,15 +35,3 @@
 ## Integrations
 
 ## EOS & Configs
-
-- TDB January 11th
-- Morley -> out last two weeks
-- Kevin
-
-- approved list
-	- Life Button AI
-	- GoHighLevel
-- Firewall Issue
-	- Discord video
-	- Assurity's website assurelink.assurity.com
-- Send Policies
