@@ -136,8 +136,8 @@ O Canes Tryouts
 ---
 ## 2026-12-10 (p.72)
 
-- [ ] Board Change Review Meeting
-- [ ] Follow Up Actions from Advantage Group Call
+- [x] Board Change Review Meeting
+- [x] Follow Up Actions from Advantage Group Call
 - [ ] Finalize Cyber Billing Answers
 - [ ] Switch Emails
 	- [ ] Lindsey
@@ -151,7 +151,7 @@ O Canes Tryouts
 - [ ] Figure out Kaseya costs (from 1:1 w/Will on 11/16)
 - [ ] Update Certification List and Layer with Tiers Doc
 - [x] Send Vigilant Non-Renewal
-- [ ] Trinity Audit Review
+- [x] Trinity Audit Review
 - [x] Setup approved list Process
 	- For Advantage Group
 		- Life Button AI
