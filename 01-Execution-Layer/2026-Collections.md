@@ -360,3 +360,13 @@ These pages show a system diagram for “Nova Wafers.” The clearer inked versi
 	- Boy -> 16yo -> 
 	- Boy -> 14yo ->
 	- Girl -> 8yo -> Charlotte
+
+### Alignment Call with Jake
+
+- Judgement Statements
+- Claude Questions
+- Lack of Communication
+- Broken Trust and Communicating to me. How do we move forward?
+- Recklessness
+	- Hatz
+	- 
