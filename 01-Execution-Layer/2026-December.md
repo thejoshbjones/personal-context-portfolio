@@ -138,16 +138,16 @@ O Canes Tryouts
 
 - [x] Board Change Review Meeting
 - [x] Follow Up Actions from Advantage Group Call
-- [ ] Finalize Cyber Billing Answers
-- [ ] Switch Emails
-	- [ ] Lindsey
-	- [ ] Vivian
-	- [ ] Tim
-- [ ] Schedule the Brazos audit closing meeting (KRISP: ITV - Brazos ITSC 11-18, due 11-25) <--pg72-12-8
+- [ ] Finalize Cyber Billing Answers -->pg73-12-14
+- [ ] Switch Emails -->pg73-12-14
+	- [ ] Lindsey -->pg73-12-14
+	- [ ] Vivian -->pg73-12-14
+	- [ ] Tim -->pg73-12-14
+- [ ] Schedule the Brazos audit closing meeting (KRISP: ITV - Brazos ITSC 11-18, due 11-25) <--pg72-12-8 -->pg73-12-14
 - [ ] Validate Chris's Guardian deployment standard and make it available outside projects (KRISP: ITV - Adding/Removing Users 11-13, due 11-25) <--pg72-12-8
-- [ ] Get the audit reports from the team and send them to Todd (KRISP: ITV - Brazos ITSC 11-18, due 11-24) <--pg72-12-8
-- [ ] Finalize tabletop <--pg72-12-8
-- [ ] Send the tabletop test report to the team (KRISP: ITV - Brazos ITSC 11-18, due 11-25) <--pg72-12-8
+- [ ] Get the audit reports from the team and send them to Todd (KRISP: ITV - Brazos ITSC 11-18, due 11-24) <--pg72-12-8 -->pg73-12-14
+- [ ] Finalize tabletop <--pg72-12-8 -->pg73-12-14
+- [ ] Send the tabletop test report to the team (KRISP: ITV - Brazos ITSC 11-18, due 11-25) <--pg72-12-8 -->pg73-12-14
 - [ ] Figure out Kaseya costs (from 1:1 w/Will on 11/16)
 - [ ] Update Certification List and Layer with Tiers Doc
 - [x] Send Vigilant Non-Renewal
@@ -161,3 +161,34 @@ O Canes Tryouts
 	- Assurity's website assurelink.assurity.com
 - [x] Send AI Policy Templates
 - [x] Sign Up For Select Tryouts
+
+---
+## 2026-12-11 (p.73)
+
+- [x] Galactic Calls
+- [x] Minute Game Beta Call
+- [x] Audit Collab Calls
+- [x] John from WeSolveThat
+- [x] Jake Reset Call
+
+---
+## 2026-12-12 (p.73)
+
+- [x] Bee's Party
+- [x] DA Tryouts
+
+---
+## 2026-12-14 (p.73)
+
+- [ ] Texas Wind Registration
+- [ ] Trinity Audit Finalization
+- [ ] Switch Emails <--pg72-12-10
+	- [ ] Lindsey <--pg72-12-10
+	- [ ] Vivian <--pg72-12-10
+	- [ ] Tim <--pg72-12-10
+- [ ] Finalize Cyber Billing Answers <--pg72-12-10
+- [ ] Get the audit reports from the team and send them to Todd (KRISP: ITV - Brazos ITSC 11-18, due 11-24) <--pg73-12-10
+- [ ] Schedule the Brazos audit closing meeting (KRISP: ITV - Brazos ITSC 11-18, due 11-25) <--pg73-12-10
+- [ ] Finalize tabletop <--pg73-12-10
+- [ ] Send the tabletop test report to the team (KRISP: ITV - Brazos ITSC 11-18, due 11-25) <--pg73-12-10
+- [ ] Prep LOB Call
