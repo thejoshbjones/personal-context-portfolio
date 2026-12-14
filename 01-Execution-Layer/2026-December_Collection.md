@@ -28,6 +28,8 @@
 			- Plains
 		- Move Guardian Plan Call?
 		- FCSLA move with Mark
+	- Todd
+		- Configuration Types
 
 ## 1:1 Down
 - 12/6/2026
