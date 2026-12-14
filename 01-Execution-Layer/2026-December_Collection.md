@@ -16,6 +16,18 @@
 		- Tina Job Description
 		- Mauser and Questar...brutal
 	- Todd
+- 12/14/2026
+	- Will
+		- LOB Format Adjustment
+			- Include Kellie and Jordan
+		- Called it on the vulscan
+			- Kaseya -> In Q1 get demo of RocketCyber and review best practices
+		- Audit Items
+			- Trinity
+			- Crockett
+			- Plains
+		- Move Guardian Plan Call?
+		- FCSLA move with Mark
 
 ## 1:1 Down
 - 12/6/2026
