@@ -53,4 +53,5 @@
 - SLA for Closure
 - Backup Health
 - Patch Health
+- Why are Cloud COGS Increasing over 12 months?
 ## EOS & Configs
