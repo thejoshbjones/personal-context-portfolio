@@ -61,3 +61,6 @@
 - What are the documents on the front end?
 - What is available on the site?
 - Trascribe the Interview
+- Ask for one person from each team or line of business
+- change question 6 from technical maturity to something else
+- If you had to pick 2-3 people to model emails from, who would that be
