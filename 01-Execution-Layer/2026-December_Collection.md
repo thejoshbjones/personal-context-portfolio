@@ -55,3 +55,9 @@
 - Patch Health
 - Why are Cloud COGS Increasing over 12 months?
 ## EOS & Configs
+
+
+## OCP
+- What are the documents on the front end?
+- What is available on the site?
+- Trascribe the Interview
