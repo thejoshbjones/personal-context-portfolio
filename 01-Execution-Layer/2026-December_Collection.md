@@ -49,4 +49,7 @@
 
 ## Integrations
 
+- CSAT
+- Backup Health
+- Patch Health
 ## EOS & Configs
