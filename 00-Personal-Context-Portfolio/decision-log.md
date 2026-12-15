@@ -66,3 +66,21 @@
 - **Implications for future work:**
   - Daily WIN should be treated as part of the operating rhythm.
   - Suggestions for planning, prioritization, or daily execution should fit into this cadence rather than bypass it.
+
+---
+
+## D-005: Count Overlapping Firm Bookings in Full for Escalation Capacity
+
+- **Date:** 2026-12-15
+- **Area:** Escalation Team Metrics / Capacity Planning
+- **Decision:** In the weekly escalation metrics, firm scheduled work counts every Firm booking at full hours, including double- and triple-booked overlaps. It is measured for the report period itself, against 32 hrs per engineer per week (the 80% utilization goal).
+- **Context:** The Dec 7–13, 2026 report showed 5 firm hours (1% of goal) because it measured the 4 weeks after the run date instead of the report week. When the report week was re-pulled, Anthony Holt showed 25.5 firm hours, several of them overlapping on Wednesday.
+- **Alternatives considered:**
+  - Merge overlapping bookings so each clock hour counts once (Holt = 23.5).
+  - Exclude routine items such as Site Optimizations (Holt = 20.5).
+  - Count every booking at full hours (Holt = 25.5).
+- **Rationale:** Overlapping bookings are still real work items that have to be handled. The metric exists to show both an engineer's availability and their true capacity for more work. Overstating committed load paints a more honest picture than merging overlaps away.
+- **Implications for future work:**
+  - Firm hours above 100% of goal mean the engineer is overcommitted. They are not a data error.
+  - Reports should flag overlaps and list the tickets behind each engineer's hours. They should not reduce the total.
+  - The 4-week forward look-ahead is a separate, optional metric. It never substitutes for the period number.
