@@ -50,6 +50,7 @@
 ## Integrations
 
 - CSAT
+- SLA for Closure
 - Backup Health
 - Patch Health
 ## EOS & Configs
