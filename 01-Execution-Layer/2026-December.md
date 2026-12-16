@@ -189,6 +189,6 @@ O Canes Tryouts
 - [ ] Finalize Cyber Billing Answers <--pg72-12-10
 - [ ] Get the audit reports from the team and send them to Todd (KRISP: ITV - Brazos ITSC 11-18, due 11-24) <--pg73-12-10
 - [ ] Schedule the Brazos audit closing meeting (KRISP: ITV - Brazos ITSC 11-18, due 11-25) <--pg73-12-10
-- [ ] Finalize tabletop <--pg73-12-10
+- [x] Finalize tabletop <--pg73-12-10
 - [ ] Send the tabletop test report to the team (KRISP: ITV - Brazos ITSC 11-18, due 11-25) <--pg73-12-10
-- [ ] Prep LOB Call
+- [x] Prep LOB Call
