@@ -180,8 +180,8 @@ O Canes Tryouts
 ---
 ## 2026-12-14 (p.73)
 
-- [ ] Texas Wind Registration
-- [ ] Trinity Audit Finalization
+- [x] Texas Wind Registration
+- [x] Trinity Audit Finalization
 - [ ] Switch Emails <--pg72-12-10
 	- [ ] Lindsey <--pg72-12-10
 	- [ ] Vivian <--pg72-12-10
