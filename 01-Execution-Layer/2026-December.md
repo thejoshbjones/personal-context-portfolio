@@ -209,8 +209,8 @@ O Canes Tryouts
 - [ ] Hike
 - [ ] Research
 - [ ] Datacenters
-- [ ] Quantum
-- [ ] Door Hinges
+	- [ ] Quantum
+	- [ ] Door Hinges
 - [ ] Cut Wood
 - [ ] Note for Beckett
 
