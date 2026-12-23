@@ -213,6 +213,7 @@ O Canes Tryouts
 	- [ ] Door Hinges
 - [ ] Cut Wood
 - [ ] Note for Beckett
+- [ ] Fix Swing
 
 ---
 ## 2026-12-28 (p.xx)
