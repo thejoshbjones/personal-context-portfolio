@@ -216,6 +216,8 @@ O Canes Tryouts
 - [ ] Fix Swing
 - [ ] Batteries
 - [ ] Gift for J.B.
+- [ ] Gift for Dad
+- [ ] Deposit Cash
 
 ---
 ## 2026-12-28 (p.xx)
