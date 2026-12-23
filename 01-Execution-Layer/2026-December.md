@@ -205,8 +205,8 @@ O Canes Tryouts
 ---
 ## 2026-12-23 (p.74)
 
-- [ ] Fix Minute Game Start
-- [ ] Hike
+- [x] Fix Minute Game Start
+- [x] Hike
 - [ ] Research
 - [ ] Datacenters
 	- [ ] Quantum
@@ -214,6 +214,8 @@ O Canes Tryouts
 - [ ] Cut Wood
 - [ ] Note for Beckett
 - [ ] Fix Swing
+- [ ] Batteries
+- [ ] Gift for J.B.
 
 ---
 ## 2026-12-28 (p.xx)
