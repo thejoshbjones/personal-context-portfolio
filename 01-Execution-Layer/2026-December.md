@@ -203,7 +203,19 @@ O Canes Tryouts
 - [x] Trinity and Brazos Calls
 
 ---
-## 2026-12-22 (p.74)
+## 2026-12-23 (p.74)
+
+- [ ] Fix Minute Game Start
+- [ ] Hike
+- [ ] Research
+- [ ] Datacenters
+- [ ] Quantum
+- [ ] Door Hinges
+- [ ] Cut Wood
+- [ ] Note for Beckett
+
+---
+## 2026-12-28 (p.xx)
 
 - [ ] Send connection from F.T. Events <--pg71-12-6
 - [ ] Send emails to Brian Clause <--pg71-12-6
