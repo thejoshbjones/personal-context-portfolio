@@ -218,6 +218,8 @@ O Canes Tryouts
 - [ ] Gift for J.B.
 - [ ] Gift for Dad
 - [ ] Deposit Cash
+- [ ] ~~Return Epoxy~~
+- [ ] Fix Drawer
 
 ---
 ## 2026-12-28 (p.xx)
