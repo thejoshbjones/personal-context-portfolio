@@ -212,14 +212,23 @@ O Canes Tryouts
 	- [ ] Quantum
 	- [ ] Door Hinges
 - [ ] Cut Wood
-- [ ] Note for Beckett
-- [ ] Fix Swing
-- [ ] Batteries
-- [ ] Gift for J.B.
-- [ ] Gift for Dad
-- [ ] Deposit Cash
+- [ ] Note for Beckett -->pg74-12-24
+- [x] Fix Swing
+- [x] Batteries
+- [x] Gift for J.B.
+- [x] Gift for Dad
+- [x] Deposit Cash
 - [ ] ~~Return Epoxy~~
-- [ ] Fix Drawer
+- [x] Fix Drawer
+
+---
+## 2026-12-28 (p.xx)
+
+- [ ] Fix Knob on shower
+- [ ] Look up Football Game
+- [ ] Talk to Caulder about Baseball
+- [ ] Fix Trashcan
+- [ ] Note for Beckett <--pg74-12-23
 
 ---
 ## 2026-12-28 (p.xx)
