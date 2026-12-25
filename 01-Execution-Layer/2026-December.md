@@ -224,10 +224,10 @@ O Canes Tryouts
 ---
 ## 2026-12-28 (p.xx)
 
-- [ ] Fix Knob on shower
+- [x] Fix Knob on shower
 - [ ] Look up Football Game
 - [ ] Talk to Caulder about Baseball
-- [ ] Fix Trashcan
+- [x] Fix Trashcan
 - [ ] Note for Beckett <--pg74-12-23
 
 ---
