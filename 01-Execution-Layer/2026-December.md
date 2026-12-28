@@ -249,4 +249,8 @@ O Canes Tryouts
 - [ ] Get back to Mark at Farmers State Bank
 - [ ] FSB Crockett Audit
 - [ ] Trinity Bank F.U.
-- [ ] Panhandle Bank Term
+- [x] Panhandle Bank Term
+- [x] Citizen's Bank Clovis
+- [ ] Ameristate Outreach
+- [ ] InBank F.U.
+- [ ] Quarterly Breakdown to Will, Todd, Jake
