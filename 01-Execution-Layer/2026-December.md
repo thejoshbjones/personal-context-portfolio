@@ -222,16 +222,16 @@ O Canes Tryouts
 - [x] Fix Drawer
 
 ---
-## 2026-12-28 (p.xx)
+## 2026-12-24 (p.74)
 
 - [x] Fix Knob on shower
-- [ ] Look up Football Game
-- [ ] Talk to Caulder about Baseball
+- [x] Look up Football Game
+- [ ] Talk to Caulder about Baseball -->pg74-12-28
 - [x] Fix Trashcan
-- [ ] Note for Beckett <--pg74-12-23
+- [ ] Note for Beckett <--pg74-12-23 -->pg74-12-28
 
 ---
-## 2026-12-28 (p.xx)
+## 2026-12-28 (p.74)
 
 - [ ] Send connection from F.T. Events <--pg71-12-6
 - [ ] Send emails to Brian Clause <--pg71-12-6
@@ -242,3 +242,7 @@ O Canes Tryouts
 - [ ] Figure out Kaseya costs (from 1:1 w/Will on 11/16) <--pg72-12-10
 - [ ] Switch Emails <--pg73-12-14
 	- [ ] Tim <--pg73-12-14
+- [ ] Talk to Caulder about Baseball <--pg74-12-24
+- [ ] Note for Beckett <--pg74-12-24
+- [ ] Math out Baseball alternatives
+- [ ] launch app
