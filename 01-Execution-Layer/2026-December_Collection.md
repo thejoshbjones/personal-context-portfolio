@@ -38,6 +38,9 @@
 			- Plains Letter?
 		- Firewall Issues
 		- Cloud Financial Correction
+		- VMWare
+	- Todd
+		- 
 
 ## 1:1 Down
 - 12/6/2026
