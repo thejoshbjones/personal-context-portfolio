@@ -31,6 +31,13 @@
 	- Todd
 		- Configuration Types
 		- Gary Fish
+- 12/28/2026
+	- Will
+		- Income Statement Permissions
+		- Lots of Bank Audit Recovery Issues
+			- Plains Letter?
+		- Firewall Issues
+		- Cloud Financial Correction
 
 ## 1:1 Down
 - 12/6/2026

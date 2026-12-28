@@ -246,3 +246,7 @@ O Canes Tryouts
 - [ ] Note for Beckett <--pg74-12-24
 - [ ] Math out Baseball alternatives
 - [ ] launch app
+- [ ] Get back to Mark at Farmers State Bank
+- [ ] FSB Crockett Audit
+- [ ] Trinity Bank F.U.
+- [ ] Panhandle Bank Term
