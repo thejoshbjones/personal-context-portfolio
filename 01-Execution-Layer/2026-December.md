@@ -46,14 +46,14 @@
 ---
 ## 2026-12-01 (p.71)
 
-- [ ] Review & Initial outreach to Galactic Advisors Customers <--pg68-11-30  -->pg71-12-2
+- [x] Review & Initial outreach to Galactic Advisors Customers <--pg68-11-30  -->pg71-12-2
 - [x] Find Scheduling Guides used by dispatch <--pg68-11-30  -->pg71-12-2
 - [x] 1:1 calls w/team
 
 ---
 ## 2026-12-02 (p.71)
 
-- [ ] Review & Initial outreach to Galactic Advisors Customers <--pg71-12-1  -->pg71-12-3
+- [x] Review & Initial outreach to Galactic Advisors Customers <--pg71-12-1  -->pg71-12-3
 - [x] Find Scheduling Guides used by dispatch <--pg71-12-1
 - [x] AI Strategic Planning
 
@@ -139,12 +139,12 @@ O Canes Tryouts
 - [x] Board Change Review Meeting
 - [x] Follow Up Actions from Advantage Group Call
 - [x] Finalize Cyber Billing Answers -->pg73-12-14
-- [ ] Switch Emails -->pg73-12-14
+- [x] Switch Emails -->pg73-12-14
 	- [x] Lindsey -->pg73-12-14
 	- [x] Vivian -->pg73-12-14
-	- [ ] Tim -->pg73-12-14
+	- [x] Tim -->pg73-12-14
 - [x] Schedule the Brazos audit closing meeting (KRISP: ITV - Brazos ITSC 11-18, due 11-25) <--pg72-12-8 -->pg73-12-14
-- [ ] Validate Chris's Guardian deployment standard and make it available outside projects (KRISP: ITV - Adding/Removing Users 11-13, due 11-25) <--pg72-12-8 -->pg74-12-22
+- [x] Validate Chris's Guardian deployment standard and make it available outside projects (KRISP: ITV - Adding/Removing Users 11-13, due 11-25) <--pg72-12-8 -->pg74-12-22
 - [x] Get the audit reports from the team and send them to Todd (KRISP: ITV - Brazos ITSC 11-18, due 11-24) <--pg72-12-8 -->pg73-12-14
 - [x] Finalize tabletop <--pg72-12-8 -->pg73-12-14
 - [x] Send the tabletop test report to the team (KRISP: ITV - Brazos ITSC 11-18, due 11-25) <--pg72-12-8 -->pg73-12-14
@@ -182,10 +182,10 @@ O Canes Tryouts
 
 - [x] Texas Wind Registration
 - [x] Trinity Audit Finalization
-- [x] Switch Emails <--pg72-12-10 -->pg74-12-22
+- [x] Switch Emails <--pg72-12-10 -->pg74-12-28
 	- [x] Lindsey <--pg72-12-10
 	- [x] Vivian <--pg72-12-10
-	- [x] Tim <--pg72-12-10 -->pg74-12-22
+	- [x] Tim <--pg72-12-10 -->pg74-12-28
 - [x] Finalize Cyber Billing Answers <--pg72-12-10 -->pg74-12-16
 - [x] Get the audit reports from the team and send them to Todd (KRISP: ITV - Brazos ITSC 11-18, due 11-24) <--pg73-12-10
 - [x] Schedule the Brazos audit closing meeting (KRISP: ITV - Brazos ITSC 11-18, due 11-25) <--pg73-12-10
@@ -207,11 +207,11 @@ O Canes Tryouts
 
 - [x] Fix Minute Game Start
 - [x] Hike
-- [ ] Research
-- [ ] Datacenters
-	- [ ] Quantum
-	- [ ] Door Hinges
-- [ ] Cut Wood
+- [ ] Research -->pg75-12-31
+- [ ] Datacenters -->pg75-12-31
+	- [ ] Quantum -->pg75-12-31
+	- [ ] Door Hinges -->pg75-12-31
+- [x] Cut Wood
 - [ ] Note for Beckett -->pg74-12-24
 - [x] Fix Swing
 - [x] Batteries
@@ -233,20 +233,20 @@ O Canes Tryouts
 ---
 ## 2026-12-28 (p.74)
 
-- [ ] Send connection from F.T. Events <--pg71-12-6
-- [ ] Send emails to Brian Clause <--pg71-12-6
-	- [ ] AI Stuff - JJC <--pg71-12-6
-	- [ ] AI Hackathon with Jesse - FT <--pg71-12-6
-- [ ] Split project COGS from MRR COGS and separate MRR vs project profitability on the slides <--pg72-12-7
-- [ ] Validate Chris's Guardian deployment standard and make it available outside projects <--pg72-12-10
-- [ ] Figure out Kaseya costs (from 1:1 w/Will on 11/16) <--pg72-12-10
+- [ ] Send connection from F.T. Events <--pg71-12-6 -->pg75-12-31
+- [ ] Send emails to Brian Clause <--pg71-12-6 -->pg75-12-31
+	- [ ] AI Stuff - JJC <--pg71-12-6 -->pg75-12-31
+	- [ ] AI Hackathon with Jesse - FT <--pg71-12-6 -->pg75-12-31
+- [ ] Split project COGS from MRR COGS and separate MRR vs project profitability on the slides <--pg72-12-7 -->pg75-12-31
+- [x] Validate Chris's Guardian deployment standard and make it available outside projects <--pg72-12-10
+- [ ] Figure out Kaseya costs (from 1:1 w/Will on 11/16) <--pg72-12-10 -->pg75-12-31
 - [x] Switch Emails <--pg73-12-14
 	- [x] Tim <--pg73-12-14
 - [x] Talk to Caulder about Baseball <--pg74-12-24
-- [ ] Note for Beckett <--pg74-12-24
-- [ ] Math out Baseball alternatives
-- [ ] launch app
-- [ ] Get back to Mark at Farmers State Bank
+- [ ] Note for Beckett <--pg74-12-24 -->pg75-12-31
+- [x] Math out Baseball alternatives
+- [ ] launch app -->pg75-12-31
+- [ ] Get back to Mark at Farmers State Bank -->pg75-12-31
 - [x] FSB Crockett Audit
 - [x] Trinity Bank F.U.
 - [x] Panhandle Bank Term
@@ -254,3 +254,20 @@ O Canes Tryouts
 - [x] Ameristate Outreach
 - [x] InBank F.U.
 - [x] Quarterly Breakdown to Will, Todd, Jake
+
+---
+## 2026-12-31 (p.75)
+
+- [ ] Research <--pg74-12-23
+- [ ] Datacenters <--pg74-12-23
+	- [ ] Quantum <--pg74-12-23
+	- [ ] Door Hinges <--pg74-12-23
+- [ ] Send connection from F.T. Events <--pg74-12-28
+- [ ] Send emails to Brian Clause <--pg74-12-28
+	- [ ] AI Stuff - JJC <--pg74-12-28
+	- [ ] AI Hackathon with Jesse - FT <--pg74-12-28
+- [ ] Split project COGS from MRR COGS and separate MRR vs project profitability on the slides <--pg74-12-28
+- [ ] Figure out Kaseya costs (from 1:1 w/Will on 11/16) <--pg74-12-28
+- [ ] Note for Beckett <--pg74-12-28
+- [ ] launch app <--pg74-12-28
+- [ ] Get back to Mark at Farmers State Bank <--pg74-12-28
