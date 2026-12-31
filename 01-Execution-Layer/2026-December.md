@@ -182,10 +182,10 @@ O Canes Tryouts
 
 - [x] Texas Wind Registration
 - [x] Trinity Audit Finalization
-- [ ] Switch Emails <--pg72-12-10 -->pg74-12-22
+- [x] Switch Emails <--pg72-12-10 -->pg74-12-22
 	- [x] Lindsey <--pg72-12-10
 	- [x] Vivian <--pg72-12-10
-	- [ ] Tim <--pg72-12-10 -->pg74-12-22
+	- [x] Tim <--pg72-12-10 -->pg74-12-22
 - [x] Finalize Cyber Billing Answers <--pg72-12-10 -->pg74-12-16
 - [x] Get the audit reports from the team and send them to Todd (KRISP: ITV - Brazos ITSC 11-18, due 11-24) <--pg73-12-10
 - [x] Schedule the Brazos audit closing meeting (KRISP: ITV - Brazos ITSC 11-18, due 11-25) <--pg73-12-10
@@ -226,7 +226,7 @@ O Canes Tryouts
 
 - [x] Fix Knob on shower
 - [x] Look up Football Game
-- [ ] Talk to Caulder about Baseball -->pg74-12-28
+- [x] Talk to Caulder about Baseball -->pg75-12-28
 - [x] Fix Trashcan
 - [ ] Note for Beckett <--pg74-12-23 -->pg74-12-28
 
@@ -240,17 +240,17 @@ O Canes Tryouts
 - [ ] Split project COGS from MRR COGS and separate MRR vs project profitability on the slides <--pg72-12-7
 - [ ] Validate Chris's Guardian deployment standard and make it available outside projects <--pg72-12-10
 - [ ] Figure out Kaseya costs (from 1:1 w/Will on 11/16) <--pg72-12-10
-- [ ] Switch Emails <--pg73-12-14
-	- [ ] Tim <--pg73-12-14
-- [ ] Talk to Caulder about Baseball <--pg74-12-24
+- [x] Switch Emails <--pg73-12-14
+	- [x] Tim <--pg73-12-14
+- [x] Talk to Caulder about Baseball <--pg74-12-24
 - [ ] Note for Beckett <--pg74-12-24
 - [ ] Math out Baseball alternatives
 - [ ] launch app
 - [ ] Get back to Mark at Farmers State Bank
-- [ ] FSB Crockett Audit
-- [ ] Trinity Bank F.U.
+- [x] FSB Crockett Audit
+- [x] Trinity Bank F.U.
 - [x] Panhandle Bank Term
 - [x] Citizen's Bank Clovis
-- [ ] Ameristate Outreach
-- [ ] InBank F.U.
-- [ ] Quarterly Breakdown to Will, Todd, Jake
+- [x] Ameristate Outreach
+- [x] InBank F.U.
+- [x] Quarterly Breakdown to Will, Todd, Jake
