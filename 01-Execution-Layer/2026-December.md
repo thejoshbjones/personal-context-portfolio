@@ -264,14 +264,15 @@ O Canes Tryouts
 - [ ] Note for Beckett <--pg75-12-28
 - [x] launch app <--pg75-12-28
 - [ ] Trailer Repairs
-	- [ ] Reflectors
-	- [ ] Outlet
+	- [x] Reflectors
+	- [x] Outlet
 	- [ ] Toilet Seat
 	- [ ] Tires
-	- [ ] Windows & Screens
+	- [x] Windows & Screens
 	- [ ] Test
-- [ ] Move Brush
+- [x] Move Brush
 - [ ] Load Scrap
+- [ ] Bullet Journal for New Year
 
 
 - [ ] Door Hinges <--pg74-12-23
