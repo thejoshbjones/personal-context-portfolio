@@ -262,7 +262,7 @@ O Canes Tryouts
 	- [ ] Datacenters <--pg74-12-23
 	- [ ] Quantum <--pg74-12-23
 - [ ] Note for Beckett <--pg75-12-28
-- [ ] launch app <--pg75-12-28
+- [x] launch app <--pg75-12-28
 - [ ] Trailer Repairs
 	- [ ] Reflectors
 	- [ ] Outlet
