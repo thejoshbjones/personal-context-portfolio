@@ -208,9 +208,9 @@ O Canes Tryouts
 - [x] Fix Minute Game Start
 - [x] Hike
 - [ ] Research -->pg75-12-31
-- [ ] Datacenters -->pg75-12-31
+	- [ ] Datacenters -->pg75-12-31
 	- [ ] Quantum -->pg75-12-31
-	- [ ] Door Hinges -->pg75-12-31
+- [ ] Door Hinges -->pg75-12-31
 - [x] Cut Wood
 - [ ] Note for Beckett -->pg74-12-24
 - [x] Fix Swing
@@ -259,15 +259,27 @@ O Canes Tryouts
 ## 2026-12-31 (p.75)
 
 - [ ] Research <--pg74-12-23
-- [ ] Datacenters <--pg74-12-23
+	- [ ] Datacenters <--pg74-12-23
 	- [ ] Quantum <--pg74-12-23
-	- [ ] Door Hinges <--pg74-12-23
+- [ ] Note for Beckett <--pg75-12-28
+- [ ] launch app <--pg75-12-28
+- [ ] Trailer Repairs
+	- [ ] Reflectors
+	- [ ] Outlet
+	- [ ] Toilet Seat
+	- [ ] Tires
+	- [ ] Windows & Screens
+	- [ ] Test
+- [ ] Move Brush
+- [ ] Load Scrap
+
+
+- [ ] Door Hinges <--pg74-12-23
 - [ ] Send connection from F.T. Events <--pg74-12-28
 - [ ] Send emails to Brian Clause <--pg74-12-28
 	- [ ] AI Stuff - JJC <--pg74-12-28
 	- [ ] AI Hackathon with Jesse - FT <--pg74-12-28
 - [ ] Split project COGS from MRR COGS and separate MRR vs project profitability on the slides <--pg74-12-28
 - [ ] Figure out Kaseya costs (from 1:1 w/Will on 11/16) <--pg74-12-28
-- [ ] Note for Beckett <--pg74-12-28
-- [ ] launch app <--pg74-12-28
+
 - [ ] Get back to Mark at Farmers State Bank <--pg74-12-28
