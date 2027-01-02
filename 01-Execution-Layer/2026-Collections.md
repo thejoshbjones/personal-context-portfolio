@@ -31,6 +31,22 @@ Tht → Breath Prayer for the worker: "Let my value be found in You and not in w
 
 ## Books To Read (p.382)
 
+- [ ] LOTR
+- [ ] Good to Great
+- [ ] Built to Last
+- [ ] Mastering the Rockefeller Habits
+- [ ] High Performance Habits
+- [ ] How Highly Effective People Speak
+- [x] The Bullshit Free Book
+- [ ] A Non-Anxious Pressence
+- [ ] Extreme Ownershipl
+- [ ] God, Human, Animal, Machine
+- [ ] Anti-Greed Gospel
+- [ ] Four Thousand Weeks
+- [ ] Living Life Backwards
+- [ ] Chop Wood, Carry Water
+- [ ] Art of Possibility
+
 ---
 
 ## [[2026-Delegated_Tasks-FollowUp]] (p.381-378)
