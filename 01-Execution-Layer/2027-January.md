@@ -53,3 +53,30 @@
 - [ ] Order Vent
 
 ---
+
+## 2027-01-02 (p.10)
+
+- [ ] Kids YouTube <--pg58-9-1
+- [ ] Update Budget Sheet <--pg58-9-1
+- [ ] TBR Schedules (from 1:1 w/Dub on 11/30) <--pg325-11-30
+- [ ] Follow Up with Frank on RMA sending to Douglas Abbott at Cisco (from 1:1 w/Dub on 11/30) <--pg325-11-30
+- [ ] Research <--pg75-12-31
+	- [ ] Datacenters <--pg75-12-31
+	- [ ] Quantum <--pg75-12-31
+- [ ] Note for Beckett <--pg75-12-31
+- [ ] Trailer Repairs <--pg75-12-31
+	- [ ] Toilet Seat <--pg75-12-31
+	- [ ] Tires <--pg75-12-31
+	- [ ] Test <--pg75-12-31
+- [ ] Load Scrap <--pg75-12-31
+- [ ] Bullet Journal for New Year <--pg75-12-31
+- [ ] Door Hinges <--pg75-12-31
+- [ ] Send connection from F.T. Events <--pg75-12-31
+- [ ] Send emails to Brian Clause <--pg75-12-31
+	- [ ] AI Stuff - JJC <--pg75-12-31
+	- [ ] AI Hackathon with Jesse - FT <--pg75-12-31
+- [ ] Split project COGS from MRR COGS and separate MRR vs project profitability on the slides <--pg75-12-31
+- [ ] Figure out Kaseya costs (from 1:1 w/Will on 11/16) <--pg75-12-31
+- [ ] Get back to Mark at Farmers State Bank <--pg75-12-31
+
+---

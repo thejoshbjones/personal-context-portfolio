@@ -49,9 +49,9 @@
 
 - [x] Bee Notes <--pg54-8-2
 - [x] Insurance Cards <--pg50-7-28 -->pg58-9-2
-- [ ] Kids YouTube <--pg50-7-28
+- [ ] Kids YouTube <--pg50-7-28 -->pg10-1-2
 - [x] Reach out to Beta Users  <--pg50-7-23 -->pg58-9-2
-- [ ] Update Budget Sheet  <--pg50-7-23
+- [ ] Update Budget Sheet  <--pg50-7-23 -->pg10-1-2
 - [x] Cancel AT&T -->pg58-9-2
 - [x] Globe Life -->pg58-9-2
 - [x] Connect Eli and Aaron to Dub and Matt -->pg58-9-2

@@ -258,29 +258,29 @@ O Canes Tryouts
 ---
 ## 2026-12-31 (p.75)
 
-- [ ] Research <--pg74-12-23
-	- [ ] Datacenters <--pg74-12-23
-	- [ ] Quantum <--pg74-12-23
-- [ ] Note for Beckett <--pg75-12-28
+- [ ] Research <--pg74-12-23 -->pg10-1-2
+	- [ ] Datacenters <--pg74-12-23 -->pg10-1-2
+	- [ ] Quantum <--pg74-12-23 -->pg10-1-2
+- [ ] Note for Beckett <--pg75-12-28 -->pg10-1-2
 - [x] launch app <--pg75-12-28
-- [ ] Trailer Repairs
+- [ ] Trailer Repairs -->pg10-1-2
 	- [x] Reflectors
 	- [x] Outlet
-	- [ ] Toilet Seat
-	- [ ] Tires
+	- [ ] Toilet Seat -->pg10-1-2
+	- [ ] Tires -->pg10-1-2
 	- [x] Windows & Screens
-	- [ ] Test
+	- [ ] Test -->pg10-1-2
 - [x] Move Brush
-- [ ] Load Scrap
-- [ ] Bullet Journal for New Year
+- [ ] Load Scrap -->pg10-1-2
+- [ ] Bullet Journal for New Year -->pg10-1-2
 
 
-- [ ] Door Hinges <--pg74-12-23
-- [ ] Send connection from F.T. Events <--pg74-12-28
-- [ ] Send emails to Brian Clause <--pg74-12-28
-	- [ ] AI Stuff - JJC <--pg74-12-28
-	- [ ] AI Hackathon with Jesse - FT <--pg74-12-28
-- [ ] Split project COGS from MRR COGS and separate MRR vs project profitability on the slides <--pg74-12-28
-- [ ] Figure out Kaseya costs (from 1:1 w/Will on 11/16) <--pg74-12-28
+- [ ] Door Hinges <--pg74-12-23 -->pg10-1-2
+- [ ] Send connection from F.T. Events <--pg74-12-28 -->pg10-1-2
+- [ ] Send emails to Brian Clause <--pg74-12-28 -->pg10-1-2
+	- [ ] AI Stuff - JJC <--pg74-12-28 -->pg10-1-2
+	- [ ] AI Hackathon with Jesse - FT <--pg74-12-28 -->pg10-1-2
+- [ ] Split project COGS from MRR COGS and separate MRR vs project profitability on the slides <--pg74-12-28 -->pg10-1-2
+- [ ] Figure out Kaseya costs (from 1:1 w/Will on 11/16) <--pg74-12-28 -->pg10-1-2
 
-- [ ] Get back to Mark at Farmers State Bank <--pg74-12-28
+- [ ] Get back to Mark at Farmers State Bank <--pg74-12-28 -->pg10-1-2
