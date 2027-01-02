@@ -10,6 +10,7 @@
 [[2023-Index]]
 [[2024-Index]]
 [[2026-Index]]
+[[2027-Index]]
 
 Seba Overview: 52–53
 [[2025-January]]

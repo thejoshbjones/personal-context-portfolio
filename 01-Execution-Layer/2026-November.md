@@ -30,7 +30,7 @@ November
 21 S 
 22 S  
 23 M  
-24 T O Isaac's B-Day (11)  
+24 T O Isaac's B-Day (12)  
 25 W  
 26 T  
 27 F O Thanksgiving  

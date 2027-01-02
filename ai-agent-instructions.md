@@ -2,7 +2,7 @@
 title: AI Agent Instructions
 type: context-portfolio
 priority: highest
-updated: 2026-11-15
+updated: 2027-01-01
 ---
 
 # AI Agent Instructions — Joshua Jones
@@ -41,7 +41,7 @@ you ask.
 ## How This Vault Works
 
 ### Task Layer
-- Tasks live in monthly daily entries (e.g., [[2026-November]])
+- Tasks live in monthly daily entries (e.g., [[2027-January]])
 - Tasks come in from KRISP via the `task-flow-sync` skill — tasks only, not meeting notes
 - Completed tasks are marked `x`
 - Open tasks have no prefix
@@ -49,7 +49,7 @@ you ask.
 - Do not assume a task is complete unless marked `x`
 
 ### Collections Layer
-- [[2026-Collections]] is the master reference for the current year
+- [[2027-Collections]] is the master reference for the current year
 - It contains: Prayer List, God Thoughts, Family Guide, Memory Verses,
   Books To Read, Delegated Tasks, and monthly collections
 - Only append to this file when explicitly instructed
@@ -101,6 +101,6 @@ LinkedIn content.
 If you are new to this vault, read in this order:
 1. This file
 2. [[00-Personal-Context-Portfolio/Personal Context Portfolio|Personal Context Portfolio]]
-3. [[2026-Index]]
-4. [[2026-Collections]]
-5. [[2026-November]]
+3. [[2027-Index]]
+4. [[2027-Collections]]
+5. [[2027-January]]

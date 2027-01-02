@@ -3,7 +3,6 @@
 [[2026 Posts]]
 [[2026-Key]]
 [[2026-Future_Log]]
-Future Log: 5–7
 [[2018–2019]]
 [[2020-Index]]
 [[2021-Index]]
@@ -11,6 +10,7 @@ Future Log: 5–7
 [[2023-Index]]
 [[2024-Index]]
 [[2025-Index]]
+[[2027-Index]]
 [[2026-January]]
 [[2026-January_Collection]]
 [[2026-February]]

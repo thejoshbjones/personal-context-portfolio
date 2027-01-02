@@ -3,7 +3,7 @@
 ## Jan 26
 
 - New Years - Holiday - 1st.
-- Leslie's B-Day 23rd (42)
+- Leslie's B-Day 3rd (42)
 - Estevan's B-Day - 6th (65)
 - Tony Hart's B-Day - 9th ()
 - My B-Day - 16th (41)

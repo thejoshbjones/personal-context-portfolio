@@ -11,6 +11,7 @@
 - [[2024-Index]]
 - [[2025-Index]]
 - [[2026-Index]]
+- [[2027-Index]]
 
 ## Collections & Back Pages
 

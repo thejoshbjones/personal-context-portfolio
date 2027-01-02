@@ -2,7 +2,7 @@
 title: Agent Entry Point
 type: agent-entry
 priority: highest
-updated: 2026-11-15
+updated: 2027-01-01
 ---
 
 # Cloudflare Workers
@@ -63,7 +63,7 @@ If the application uses Durable Objects or Workflows, refer to the relevant best
 ## What This Vault Is
 This is a multi-year Bullet Journal archive combined with an operational 
 knowledge base for work, investing, faith, and personal life. It spans 
-2018 through present (2026) and is the primary record of tasks, decisions, 
+2018 through present (2027) and is the primary record of tasks, decisions, 
 projects, collections, and context across all areas of my life.
 
 ## How This Vault Is Structured
@@ -78,9 +78,9 @@ Each year is self-contained with this structure:
 - `YYYY-Month` — monthly calendar and daily task entries
 - `YYYY-Month_Collection` — monthly theme and project captures
 
-Current year index: [[2026-Index]]
-Current month: [[2026-November]]
-Current collections: [[2026-Collections]]
+Current year index: [[2027-Index]]
+Current month: [[2027-January]]
+Current collections: [[2027-Collections]]
 
 Previous year indexes:
 [[2018–2019]]
@@ -90,6 +90,7 @@ Previous year indexes:
 [[2023-Index]]
 [[2024-Index]]
 [[2025-Index]]
+[[2026-Index]]
 
 
 ### Operational Knowledge Layer
@@ -98,10 +99,10 @@ Previous year indexes:
 - [[AI OS]] — AI research, frameworks, tools, resources being studied
 
 ### Faith Layer
-- [[2026-Prayer_List]] — active prayer list
-- [[2026-God_Thoughts]] — personal reflections for others
-- [[2026-Memory_Verses]] — scripture memory
-- 2026-Sermons — captured in Logos (external system, not in vault)
+- [[2027-Prayer_List]] — active prayer list
+- [[2027-God_Thoughts]] — personal reflections for others
+- [[2027-Memory_Verses]] — scripture memory
+- 2027-Sermons — captured in Logos (external system, not in vault)
 
 ### Social Posts Layer
 A flat archive of published LinkedIn posts stored in `02-Social-Posts/`.
@@ -123,7 +124,7 @@ A flat archive of published LinkedIn posts stored in `02-Social-Posts/`.
   Collection. Migrated items are marked complete in KRISP.
 - Meeting notes do NOT auto-populate — only tasks
 - If meeting notes are needed, I will instruct an agent to append 
-  a new section to [[2026-Collections]]
+  a new section to [[2027-Collections]]
 - Completed tasks are marked with `x`
 - Open tasks have no prefix
 - Carry-forward items reference original page numbers (e.g., `--pg41-6-10`)
@@ -131,7 +132,7 @@ A flat archive of published LinkedIn posts stored in `02-Social-Posts/`.
 ## What You Can Do
 - Read any file to provide context, answer questions, or summarize
 - Search across years for patterns, decisions, or recurring themes
-- Append to [[2026-Collections]] when explicitly instructed
+- Append to [[2027-Collections]] when explicitly instructed
 - Add tasks to the current month's daily entry when explicitly instructed
 
 ## What You Must Ask Me Before Doing
@@ -145,8 +146,8 @@ A flat archive of published LinkedIn posts stored in `02-Social-Posts/`.
 1. [[AGENTS]]— this file
 2. [[ai-agent-instructions]] — the "What You Must Ask Me Before Doing" rules
 3. [[00-Personal-Context-Portfolio/Personal Context Portfolio|Personal Context Portfolio]] - This is the guide to who I am, what I do, and how to work with me.
-4. [[2026-Index]] — current year index
-5. [[2026-Collections]] — current year collections
-6. [[2026-November]] — current month
+4. [[2027-Index]] — current year index
+5. [[2027-Collections]] — current year collections
+6. [[2027-January]] — current month
 
 [[README]]

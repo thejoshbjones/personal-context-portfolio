@@ -10,6 +10,7 @@
 [[2024-Index]]
 [[2025-Index]]
 [[2026-Index]]
+[[2027-Index]]
 
 This mirrors the index pages at the front of the notebook. Pages are original paper pages; search for `%% Page XX %%` inside the monthly or collections files to jump to them.
 
