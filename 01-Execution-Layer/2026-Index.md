@@ -40,8 +40,8 @@
 [[2026-Memory_Verses]]
 [[2026-Delegated_Tasks-FollowUp]]
 [[2026-Collections]]
-Books to Read: 382
 Family Guide: 386–385
+Books to Read: 382
 Guide to Manhood/Womanhood: 250
 MSP Superfriends: 248
 Adler Health Finance: 246

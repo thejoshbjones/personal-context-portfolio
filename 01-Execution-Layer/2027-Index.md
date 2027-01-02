@@ -40,4 +40,5 @@
 [[2027-Memory_Verses]]
 [[2027-Delegated_Tasks-FollowUp]]
 [[2027-Collections]]
-Sermons: 321–251
+Family Guide: 390-389
+Books to Read: 386

@@ -13,7 +13,7 @@
 6 W O Estevan's B-Day (66)  
 7 T  
 8 F  
-9 S O Tony Hart's B-Day ()  
+9 S O Tony Hart's B-Day ()  O Titans vs Texans
 10 S  
 11 M  
 12 T  
@@ -45,7 +45,7 @@
 
 ## 2027-01-01 (p.10)
 
-- [ ] Finish BJ
+- [x] Finish BJ
 - [ ] Fix Faucets
 	- [ ] Kids BR
 	- [ ] Adults BR

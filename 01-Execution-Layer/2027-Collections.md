@@ -20,6 +20,13 @@
 
 ## Family Guide (p.390-389)
 
+Tht → What are 5-10 fixed truths? We should list them out for kids
+	- 
+
+Tht → I would live differently if every day I came to the realization of my own unloveableness & came into a realization of God's unconditional love.
+
+Tht → Breath Prayer for the worker: "Let my value be found in You and not in what I produce. Let what I produce bring value to others."
+
 ---
 
 ## [[2027-Memory_Verses]] (p.388-387)
@@ -27,6 +34,21 @@
 ---
 
 ## Books To Read (p.386)
+
+ LOTR
+- [ ] Good to Great
+- [ ] Built to Last
+- [ ] Mastering the Rockefeller Habits
+- [ ] High Performance Habits
+- [ ] How Highly Effective People Speak
+- [ ] A Non-Anxious Pressence
+- [ ] Extreme Ownershipl
+- [ ] God, Human, Animal, Machine
+- [ ] Anti-Greed Gospel
+- [ ] Four Thousand Weeks
+- [ ] Living Life Backwards
+- [ ] Chop Wood, Carry Water
+- [ ] Art of Possibility
 
 ---
 
