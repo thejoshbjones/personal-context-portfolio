@@ -49,12 +49,17 @@
 - [ ] Fix Faucets
 	- [ ] Kids BR
 	- [ ] Adults BR
-- [ ] Order Football Tickets
+- [x] Order Football Tickets
 - [ ] Order Vent
 
 ---
 
 ## 2027-01-02 (p.10)
+
+- [ ] EOY Retreat Visit
+
+---
+
 
 - [ ] Kids YouTube <--pg58-9-1
 - [ ] Update Budget Sheet <--pg58-9-1
@@ -79,4 +84,4 @@
 - [ ] Figure out Kaseya costs (from 1:1 w/Will on 11/16) <--pg75-12-31
 - [ ] Get back to Mark at Farmers State Bank <--pg75-12-31
 
----
+
